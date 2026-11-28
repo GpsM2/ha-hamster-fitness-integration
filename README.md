@@ -3,7 +3,7 @@
 <!-- ha-marketplace:exclude-start -->
 [![Version](https://img.shields.io/github/v/release/GpsM2/ha-hamster-fitness-integration?label=version)](https://github.com/GpsM2/ha-hamster-fitness-integration/releases)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
-[![Marketplace](https://img.shields.io/badge/Marketplace-custom%20repository-orange.svg)](#step-2-install-the-integration)
+[![Marketplace](https://img.shields.io/badge/Marketplace-default-41BDF5.svg)](#step-2-install-the-integration)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2026.11%2B-41BDF5.svg)](https://www.home-assistant.io/)
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R8O124JOD1)
 <!-- ha-marketplace:exclude-end -->
@@ -95,18 +95,16 @@ Needs Home Assistant 2026.11 or newer.
 
 **Option A — through the Marketplace** (recommended)
 
+In Home Assistant, open **Settings → Marketplace**, search for
+**Hamster Fitness** and click **Download**. Or let this button open its
+page in your own Home Assistant:
+
 [![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=GpsM2&repository=ha-hamster-fitness-integration&category=integration)
 
-The button opens this repository in the Marketplace of your own Home
-Assistant (**Settings → Marketplace**) and offers to add it — no URL to
-type. Click **Download**.
-
-Hamster Fitness isn't in the Marketplace catalog yet, so searching won't
-find it until the repository has been added — which is precisely what the
-button does for you. Adding a repository this way needs the Marketplace's
-GitHub connection. If the button can't reach your instance, add
+If the search doesn't find it, add
 `https://github.com/GpsM2/ha-hamster-fitness-integration` as a custom
-repository with the category **Integration** yourself.
+repository with the category **Integration** and download it from there.
+Adding a custom repository needs the Marketplace's GitHub connection.
 
 <details>
 <summary><b>Option B — without the Marketplace</b>, by copying the files yourself</summary>
